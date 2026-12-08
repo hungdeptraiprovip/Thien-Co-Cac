@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Kiểm thử
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Bản làm việc của ứng dụng (tạo lại từ data/tsq_demo.db khi chạy)
+data/app.db
+data/app.db-journal
+
+# Dữ liệu gốc của game (không công khai)
+tutien.db
+
+# Office lock files
+~$*
+
+# Báo cáo, slide, kịch bản: nộp riêng, không đưa lên GitHub
+docs/
